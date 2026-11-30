@@ -13,10 +13,13 @@ Static site (no server code). Open `index.html` to preview locally.
    - `CNAME` record for `www` pointing to `jeremy-j-davis.github.io`
 3. In the repo: Settings > Pages > Custom domain, enter the domain, wait for the DNS check, then tick "Enforce HTTPS".
 
-## Updates by email (projects@rjrolin.com)
-Robert (and Jeremy) can add a project or change contact details by emailing projects@rjrolin.com.
+## Phone upload page (upload.rjrolin.com)
+Robert adds projects, adds photos to a project, and edits contact details from his phone.
+`rjrolin.com/upload` redirects there.
 
-- **Site data** lives in `data/site.json` (homes, other work, cover, pending drafts) and `tools/config.json` (contact details). `python3 tools/render.py` rebuilds `index.html` and the preview pages from them. `build_site.py` is only needed to rebuild everything from the original Facebook photo zips.
-- **Flow:** Cloudflare Email Routing → Worker (`worker/`) checks the sender is allowed, stores the raw email in KV and fires a `repository_dispatch` → `.github/workflows/email-update.yml` runs `tools/inbox.py` (parses the email, resizes photos, strips photo location data, writes a draft and a `preview-<token>.html` page), commits, then `tools/send_outbox.py` emails the preview link back through the Worker once the page is live. Replying YES publishes, NO discards.
-- **What an email can say:** see `tools/inbox.py` (top of file).
-- **Settings:** repo variables `WORKER_URL`, `ALLOWED_SENDERS`, `ADMIN_EMAIL`; repo secret `INBOX_SECRET`. Worker: variable `ALLOWED_SENDERS`, secrets `GITHUB_TOKEN` (fine-grained, this repo, Contents: read and write) and `INBOX_SECRET`, KV binding `INBOX`, send-email binding `MAILER`. Reply addresses must be verified destination addresses in Email Routing.
+- **Site data** lives in `data/site.json` (homes, other work, cover) and `tools/config.json` (contact details). `python3 tools/render.py` rebuilds `index.html` from them. `build_site.py` is only needed to rebuild everything from the original Facebook photo zips.
+- **Flow:** the page (`worker/src/page.js`) shrinks photos in the phone's browser (this also drops GPS data) and uploads them to the Cloudflare Worker (`worker/src/index.js`), which keeps them in KV for 2 days. Publish sends a `repository_dispatch`; `.github/workflows/site-update.yml` runs `tools/publish.py` (makes the 3 image sizes, updates the data, renders, commits), then `tools/notify.py` waits until the change is live and tells the Worker, which emails Jeremy with a one-tap undo link.
+- **Security:** 6-digit PIN (Worker secret), 5 wrong tries locks it for an hour and emails Jeremy; sign-in lasts 30 days (signed HttpOnly cookie). The workflow authenticates to the Worker with its GitHub OIDC token, so there is no shared secret. Nothing secret is in this repo.
+- **Cloudflare settings:** Worker `rj-rolin-upload` with custom domain `upload.rjrolin.com`; secrets `PIN` and `GITHUB_TOKEN` (fine-grained, this repo only, Contents: read and write); variable `ADMIN_EMAIL`; KV binding `KV`; send-email binding `MAILER`. Email Routing must be on for rjrolin.com with `ADMIN_EMAIL` verified as a destination address.
+- **Change the PIN:** Cloudflare > Workers & Pages > rj-rolin-upload > Settings > Variables and secrets > PIN. Changing it signs out every phone.
+- **Local test:** `cd worker && npm install && npx wrangler dev` with a `.dev.vars` file (`PIN=`, `GITHUB_TOKEN=`, `ADMIN_EMAIL=`, optional `GH_API=` for a mock GitHub API).

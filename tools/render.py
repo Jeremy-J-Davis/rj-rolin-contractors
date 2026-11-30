@@ -2,12 +2,11 @@
 
 Usage: python3 tools/render.py            (run from the repo root)
 
-Writes index.html, robots.txt, sitemap.xml, CNAME, and one preview-<token>.html page
-for each draft waiting for Robert's YES. Stale preview pages are removed.
+Writes index.html, robots.txt, sitemap.xml and CNAME.
 This replaces build_site.py for day-to-day updates (build_site.py rebuilt everything from
 the original Facebook photo zips; its output was frozen into data/site.json).
 """
-import copy, glob, html, json, os, re
+import html, json, os, re
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -20,7 +19,7 @@ def load():
             json.load(open(P('tools', 'config.json'), encoding='utf-8')))
 
 
-def page(site, c, banner=''):
+def page(site, c):
     homes, other, cover = site['homes'], site['other'], site['cover']
     url = c['site_url'].rstrip('/') + '/'
     rows = []
@@ -52,24 +51,7 @@ def page(site, c, banner=''):
         '__DATA__': data.replace('</', '<\\/'),
     }.items():
         t = t.replace(k, v)
-    if banner:
-        t = t.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">', 1)
-        t = t.replace('<body>', '<body>\n' + banner, 1)
     return t
-
-
-def with_draft(site, c, d):
-    """Return (site, config) as they would look if draft d were published."""
-    s, cfg = copy.deepcopy(site), copy.deepcopy(c)
-    if d['kind'] == 'contact':
-        cfg.update(d['contact'])
-    elif d['kind'] == 'project':
-        place(s, d['section'], d['project'])
-    elif d['kind'] == 'add':
-        for b in s['homes'] + s['other']:
-            if b['id'] == d['target']:
-                b['photos'] += d['photos']
-    return s, cfg
 
 
 def place(site, section, proj):
@@ -78,26 +60,12 @@ def place(site, section, proj):
     lst.sort(key=lambda b: -b['sort'])  # stable: the new project leads its year
 
 
-BANNER = ('<div style="background:#ffd84d;color:#1f2a33;padding:10px 16px;'
-          'font:600 15px/1.4 system-ui,sans-serif;text-align:center">PREVIEW ONLY, not live yet. '
-          'To publish it, reply YES to the email that sent you this link. Reply NO to throw it away.</div>')
-
-
 def render():
     site, c = load()
     url = c['site_url'].rstrip('/') + '/'
     open(P('index.html'), 'w', encoding='utf-8').write(page(site, c))
-    keep = set()
-    for d in site.get('drafts', []):
-        s, cfg = with_draft(site, c, d)
-        name = f"preview-{d['token']}.html"
-        keep.add(name)
-        open(P(name), 'w', encoding='utf-8').write(page(s, cfg, BANNER))
-    for f in glob.glob(P('preview-*.html')):
-        if os.path.basename(f) not in keep:
-            os.remove(f)
     open(P('.nojekyll'), 'w').close()
-    open(P('robots.txt'), 'w').write(f"User-agent: *\nAllow: /\nDisallow: /preview-\nSitemap: {url}sitemap.xml\n")
+    open(P('robots.txt'), 'w').write(f"User-agent: *\nAllow: /\nSitemap: {url}sitemap.xml\n")
     open(P('sitemap.xml'), 'w').write(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{esc(url)}</loc></url></urlset>\n')
     if c.get('custom_domain'):
