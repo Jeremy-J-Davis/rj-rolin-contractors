@@ -1,0 +1,17 @@
+name = "rj-rolin-email"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+REPO = "Jeremy-J-Davis/rj-rolin-contractors"
+FROM_ADDRESS = "projects@rjrolin.com"
+# ALLOWED_SENDERS is set in the Cloudflare dashboard (Settings > Variables), comma-separated.
+
+# Secrets (set in the dashboard or with `wrangler secret put`): GITHUB_TOKEN, INBOX_SECRET
+
+[[kv_namespaces]]
+binding = "INBOX"
+id = "REPLACE_WITH_KV_ID"
+
+[[send_email]]
+name = "MAILER"

@@ -1,0 +1,64 @@
+# Runs when the Cloudflare email Worker receives a message at projects@rjrolin.com.
+# The Worker stores the raw email and sends a repository_dispatch with its id.
+name: Email update
+on:
+  repository_dispatch:
+    types: [email]
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: email-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      WORKER_URL: ${{ vars.WORKER_URL }}
+      INBOX_SECRET: ${{ secrets.INBOX_SECRET }}
+      MAIL_ID: ${{ github.event.client_payload.id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pillow pillow-heif
+      - name: Fetch the email
+        run: |
+          [[ "$MAIL_ID" =~ ^[0-9a-f-]{36}$ ]] || { echo "bad id"; exit 1; }
+          curl -fsS -H "Authorization: Bearer $INBOX_SECRET" "$WORKER_URL/raw/$MAIL_ID" -o "$RUNNER_TEMP/mail.eml"
+      - name: Turn it into a draft or a published change
+        env:
+          ALLOWED_SENDERS: ${{ vars.ALLOWED_SENDERS }}
+        run: python3 tools/inbox.py "$RUNNER_TEMP/mail.eml"
+      - name: Commit and push
+        run: |
+          git config user.name "R J Rolin website robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "Email update: $(python3 -c "import json;o=json.load(open('outbox.json'));print(o[0]['subject'] if o else 'site change')")"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          curl -fsS -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true
+      - name: Email the reply (after the page is live)
+        run: python3 tools/send_outbox.py
+      - name: Delete the stored email
+        if: always()
+        run: curl -fsS -X DELETE -H "Authorization: Bearer $INBOX_SECRET" "$WORKER_URL/raw/$MAIL_ID" || true
+      - name: Tell Jeremy if something broke
+        if: failure()
+        env:
+          ADMIN_EMAIL: ${{ vars.ADMIN_EMAIL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          d = json.dumps({'to': os.environ['ADMIN_EMAIL'], 'subject': 'Website email update failed',
+                          'text': 'An email to projects@rjrolin.com could not be processed. Details: ' + os.environ['RUN_URL']}).encode()
+          urllib.request.urlopen(urllib.request.Request(os.environ['WORKER_URL'].rstrip('/') + '/notify', data=d, method='POST',
+              headers={'Authorization': 'Bearer ' + os.environ['INBOX_SECRET'], 'Content-Type': 'application/json'}), timeout=30)
+          PY
