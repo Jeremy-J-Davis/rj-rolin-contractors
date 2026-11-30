@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeremy-j-davis.github.io/rj-rolin-contractors/sitemap.xml
