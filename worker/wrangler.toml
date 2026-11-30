@@ -9,7 +9,7 @@ routes = [{ pattern = "upload.rjrolin.com", custom_domain = true }]
 
 [[kv_namespaces]]
 binding = "KV"
-id = "REPLACE_WITH_KV_ID"
+id = "533e50bb106442b893e0b37c8aef330f"
 
 [[send_email]]
 name = "MAILER"
