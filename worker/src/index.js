@@ -77,7 +77,7 @@ async function login(request, env) {
   const ok = typeof pin === "string" && /^\d{6}$/.test(pin) && (await sameText(pin, String(env.PIN || "")));
   if (!ok) {
     await env.KV.put("pin_fails", String(tries + 1), { expirationTtl: 3600 });
-    if (tries + 1 === MAX_TRIES) await alert(env, "Upload page locked", "Someone typed the wrong PIN 5 times on upload.rjrolin.com, so it is locked for an hour.\n\nIf it wasn't Robert, it may be worth changing the PIN (Cloudflare > Workers > rj-rolin-upload > Settings > Variables and secrets).");
+    if (tries + 1 === MAX_TRIES) await alert(env, "Upload page locked", "Someone typed the wrong PIN 5 times on upload.rjrolin.com, so it is locked for an hour.\n\nIf it wasn't Robert, it may be worth changing the PIN (Cloudflare > Workers & Pages > rj-rolin-contractors > Settings > Variables and secrets).");
     const left = MAX_TRIES - tries - 1;
     return json({ error: left > 0 ? `That PIN isn't right. ${left} ${left === 1 ? "try" : "tries"} left.` : "Too many wrong tries. Wait an hour and try again, or ask Jeremy." }, 401);
   }
