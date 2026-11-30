@@ -1,0 +1,15 @@
+# Cloudflare Worker for the phone upload page (upload.rjrolin.com).
+# Secrets PIN and GITHUB_TOKEN, and the ADMIN_EMAIL variable, are set in the Cloudflare
+# dashboard (or with `wrangler secret put`), never in this public repo.
+name = "rj-rolin-upload"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+keep_vars = true
+routes = [{ pattern = "upload.rjrolin.com", custom_domain = true }]
+
+[[kv_namespaces]]
+binding = "KV"
+id = "533e50bb106442b893e0b37c8aef330f"
+
+[[send_email]]
+name = "MAILER"

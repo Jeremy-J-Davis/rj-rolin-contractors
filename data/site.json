@@ -1,0 +1,1637 @@
+{
+ "cover": "h07_house-on-the-hill_01.jpg",
+ "homes": [
+  {
+   "id": "h11",
+   "name": "Home under construction in Onalaska",
+   "facts": [
+    [
+     "Status",
+     "In progress"
+    ],
+    [
+     "Location",
+     "Onalaska, TX"
+    ]
+   ],
+   "features": "",
+   "desc": "The home Robert and Jacob are building now. By November 20, 2026 the front porch trim, PEX plumbing and electrical were finished and power was connected, with drywall and exterior paint next.",
+   "posted": "Sep 18 – Nov 20, 2026",
+   "sort": 2026,
+   "progress": true,
+   "thumb": "h11_home-under-construction-in-onalaska_01.jpg",
+   "photos": [
+    [
+     "h11_home-under-construction-in-onalaska_01.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h11_home-under-construction-in-onalaska_02.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h11_home-under-construction-in-onalaska_03.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h11_home-under-construction-in-onalaska_04.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h11_home-under-construction-in-onalaska_05.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h11_home-under-construction-in-onalaska_06.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h11_home-under-construction-in-onalaska_07.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h11_home-under-construction-in-onalaska_08.jpg",
+     1600,
+     1200
+    ]
+   ]
+  },
+  {
+   "id": "h07",
+   "name": "House on the hill",
+   "facts": [
+    [
+     "Completed",
+     "2026"
+    ],
+    [
+     "Size",
+     "2,600 sq ft"
+    ],
+    [
+     "Layout",
+     "3 bed · 2.5 bath"
+    ]
+   ],
+   "features": "1,800 sq ft of covered porches, 8 ft shower, 3 gables, metal porch roofs, mother-in-law suite",
+   "desc": "Robert and Jacob built most of this home themselves. It has 1,800 sq ft of covered porches with metal porch roofs, three gables, an 8 ft shower and a mother-in-law suite.",
+   "posted": "Apr 30, 2025 – Mar 25, 2026",
+   "sort": 2026,
+   "progress": false,
+   "thumb": "h07_house-on-the-hill_01.jpg",
+   "photos": [
+    [
+     "h07_house-on-the-hill_01.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h07_house-on-the-hill_02.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_03.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_04.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_05.jpg",
+     1600,
+     1600
+    ],
+    [
+     "h07_house-on-the-hill_06.jpg",
+     1600,
+     1205
+    ],
+    [
+     "h07_house-on-the-hill_07.jpg",
+     1600,
+     1600
+    ],
+    [
+     "h07_house-on-the-hill_08.jpg",
+     1600,
+     1205
+    ],
+    [
+     "h07_house-on-the-hill_09.jpg",
+     1600,
+     1205
+    ],
+    [
+     "h07_house-on-the-hill_10.jpg",
+     1600,
+     1205
+    ],
+    [
+     "h07_house-on-the-hill_11.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_12.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_13.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_14.jpg",
+     1600,
+     1202
+    ],
+    [
+     "h07_house-on-the-hill_15.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_16.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_17.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_18.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_19.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_20.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_21.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_22.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_23.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_24.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_25.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_26.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_27.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_28.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_29.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_30.jpg",
+     1600,
+     900
+    ],
+    [
+     "h07_house-on-the-hill_31.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_32.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_33.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_34.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_35.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_36.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_37.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_38.jpg",
+     1600,
+     899
+    ],
+    [
+     "h07_house-on-the-hill_39.jpg",
+     1600,
+     900
+    ],
+    [
+     "h07_house-on-the-hill_40.jpg",
+     1600,
+     899
+    ]
+   ]
+  },
+  {
+   "id": "h10",
+   "name": "Country cabin",
+   "facts": [
+    [
+     "Size",
+     "1,008 sq ft"
+    ]
+   ],
+   "features": "",
+   "desc": "A 1,008 sq ft country cabin on a pier-and-beam foundation, posted in March 2024.",
+   "posted": "Mar 21, 2024",
+   "sort": 2024,
+   "progress": false,
+   "thumb": "h10_country-cabin_01.jpg",
+   "photos": [
+    [
+     "h10_country-cabin_01.jpg",
+     900,
+     1600
+    ]
+   ]
+  },
+  {
+   "id": "h06",
+   "name": "Blue 3-bed ranch",
+   "facts": [
+    [
+     "Completed",
+     "2023"
+    ],
+    [
+     "Size",
+     "2,000 sq ft"
+    ],
+    [
+     "Layout",
+     "3 bed · 2 bath"
+    ]
+   ],
+   "features": "Cathedral ceiling living room, large kitchen",
+   "desc": "Robert and Jacob built this home in four and a half months, from laying out the walls in September 2022 to finishing in February 2023. It has a cathedral-ceiling living room and a large kitchen.",
+   "posted": "Sep 19, 2022 – Feb 10, 2023",
+   "sort": 2023,
+   "progress": false,
+   "thumb": "h06_blue-3-bed-ranch_01.jpg",
+   "photos": [
+    [
+     "h06_blue-3-bed-ranch_01.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_02.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_03.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_04.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_05.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_06.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_07.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_08.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_09.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_10.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_11.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_12.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_13.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_14.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_15.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_16.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_17.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_18.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_19.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_20.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_21.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_22.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_23.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_24.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_25.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_26.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_27.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_28.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_29.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_30.jpg",
+     1200,
+     1600
+    ],
+    [
+     "h06_blue-3-bed-ranch_31.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_32.jpg",
+     1200,
+     1600
+    ],
+    [
+     "h06_blue-3-bed-ranch_33.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_34.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_35.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_36.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_37.jpg",
+     1600,
+     1200
+    ],
+    [
+     "h06_blue-3-bed-ranch_38.jpg",
+     1600,
+     1200
+    ]
+   ]
+  },
+  {
+   "id": "h08",
+   "name": "Two-story garage apartment",
+   "facts": [],
+   "features": "",
+   "desc": "A two-story home built over a garage. The photos follow it from framing to the finished tan siding, and two later photos show the same building painted blue.",
+   "posted": "Aug 20, 2016 (more Feb 12, 2019)",
+   "sort": 2019,
+   "progress": false,
+   "thumb": "h08_two-story-garage-apartment_01.jpg",
+   "photos": [
+    [
+     "h08_two-story-garage-apartment_01.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_02.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_03.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_04.jpg",
+     720,
+     404
+    ],
+    [
+     "h08_two-story-garage-apartment_05.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_06.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_07.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_08.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_09.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_10.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_11.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_12.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_13.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_14.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_15.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_16.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_17.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_18.jpg",
+     720,
+     404
+    ],
+    [
+     "h08_two-story-garage-apartment_19.jpg",
+     960,
+     539
+    ],
+    [
+     "h08_two-story-garage-apartment_20.jpg",
+     720,
+     404
+    ],
+    [
+     "h08_two-story-garage-apartment_21.jpg",
+     720,
+     404
+    ]
+   ]
+  },
+  {
+   "id": "h05",
+   "name": "Green ranch with two-car garage",
+   "facts": [
+    [
+     "Completed",
+     "2019"
+    ],
+    [
+     "Size",
+     "1,940 sq ft"
+    ],
+    [
+     "Layout",
+     "4 bed · 2 bath"
+    ]
+   ],
+   "features": "",
+   "desc": "A ranch home with a two-car garage. The photos show the finished exterior, the kitchen, the dining area and a bathroom.",
+   "posted": "Jul 29, 2020",
+   "sort": 2019,
+   "progress": false,
+   "thumb": "h05_green-ranch-with-two-car-garage_01.jpg",
+   "photos": [
+    [
+     "h05_green-ranch-with-two-car-garage_01.jpg",
+     960,
+     720
+    ],
+    [
+     "h05_green-ranch-with-two-car-garage_02.jpg",
+     960,
+     720
+    ],
+    [
+     "h05_green-ranch-with-two-car-garage_03.jpg",
+     960,
+     720
+    ],
+    [
+     "h05_green-ranch-with-two-car-garage_04.jpg",
+     960,
+     720
+    ],
+    [
+     "h05_green-ranch-with-two-car-garage_05.jpg",
+     960,
+     720
+    ],
+    [
+     "h05_green-ranch-with-two-car-garage_06.jpg",
+     720,
+     960
+    ],
+    [
+     "h05_green-ranch-with-two-car-garage_07.jpg",
+     960,
+     720
+    ],
+    [
+     "h05_green-ranch-with-two-car-garage_08.jpg",
+     960,
+     720
+    ],
+    [
+     "h05_green-ranch-with-two-car-garage_09.jpg",
+     960,
+     720
+    ],
+    [
+     "h05_green-ranch-with-two-car-garage_10.jpg",
+     960,
+     720
+    ],
+    [
+     "h05_green-ranch-with-two-car-garage_11.jpg",
+     960,
+     720
+    ]
+   ]
+  },
+  {
+   "id": "h04",
+   "name": "Tan metal-roof home",
+   "facts": [
+    [
+     "Completed",
+     "2019"
+    ],
+    [
+     "Size",
+     "3,300 sq ft"
+    ],
+    [
+     "Layout",
+     "4 bed · 2.5 bath"
+    ]
+   ],
+   "features": "",
+   "desc": "A home with a metal roof and a back porch. The photos follow it from framing on the new slab to the finished house, with the kitchen, the living areas and a bathroom.",
+   "posted": "Feb 12, 2019",
+   "sort": 2019,
+   "progress": false,
+   "thumb": "h04_tan-metal-roof-home_01.jpg",
+   "photos": [
+    [
+     "h04_tan-metal-roof-home_01.jpg",
+     720,
+     405
+    ],
+    [
+     "h04_tan-metal-roof-home_02.jpg",
+     720,
+     405
+    ],
+    [
+     "h04_tan-metal-roof-home_03.jpg",
+     720,
+     405
+    ],
+    [
+     "h04_tan-metal-roof-home_04.jpg",
+     720,
+     405
+    ],
+    [
+     "h04_tan-metal-roof-home_05.jpg",
+     720,
+     405
+    ],
+    [
+     "h04_tan-metal-roof-home_06.jpg",
+     720,
+     405
+    ],
+    [
+     "h04_tan-metal-roof-home_07.jpg",
+     528,
+     960
+    ],
+    [
+     "h04_tan-metal-roof-home_08.jpg",
+     720,
+     405
+    ],
+    [
+     "h04_tan-metal-roof-home_09.jpg",
+     528,
+     960
+    ],
+    [
+     "h04_tan-metal-roof-home_10.jpg",
+     720,
+     405
+    ],
+    [
+     "h04_tan-metal-roof-home_11.jpg",
+     720,
+     405
+    ],
+    [
+     "h04_tan-metal-roof-home_12.jpg",
+     720,
+     405
+    ],
+    [
+     "h04_tan-metal-roof-home_13.jpg",
+     720,
+     405
+    ],
+    [
+     "h04_tan-metal-roof-home_14.jpg",
+     720,
+     405
+    ]
+   ]
+  },
+  {
+   "id": "h09",
+   "name": "Fire-damage rebuild",
+   "facts": [],
+   "features": "",
+   "desc": "A home rebuilt after a fire. The photos show the fire damage and the interior during the rebuild.",
+   "posted": "Aug 20, 2016",
+   "sort": 2016,
+   "progress": false,
+   "thumb": "h09_fire-damage-rebuild_01.jpg",
+   "photos": [
+    [
+     "h09_fire-damage-rebuild_01.jpg",
+     960,
+     539
+    ],
+    [
+     "h09_fire-damage-rebuild_02.jpg",
+     960,
+     539
+    ],
+    [
+     "h09_fire-damage-rebuild_03.jpg",
+     960,
+     539
+    ],
+    [
+     "h09_fire-damage-rebuild_04.jpg",
+     960,
+     539
+    ],
+    [
+     "h09_fire-damage-rebuild_05.jpg",
+     960,
+     539
+    ],
+    [
+     "h09_fire-damage-rebuild_06.jpg",
+     960,
+     539
+    ],
+    [
+     "h09_fire-damage-rebuild_07.jpg",
+     720,
+     960
+    ]
+   ]
+  },
+  {
+   "id": "h03",
+   "name": "Gray ranch",
+   "facts": [
+    [
+     "Completed",
+     "2016"
+    ],
+    [
+     "Size",
+     "1,900 sq ft"
+    ],
+    [
+     "Layout",
+     "3 bed · 2 bath"
+    ]
+   ],
+   "features": "",
+   "desc": "A ranch house with an attached garage. The photos show the finished exterior, the kitchen, a closet and a tiled shower.",
+   "posted": "Apr 8, 2017",
+   "sort": 2016,
+   "progress": false,
+   "thumb": "h03_gray-ranch_01.jpg",
+   "photos": [
+    [
+     "h03_gray-ranch_01.jpg",
+     960,
+     720
+    ],
+    [
+     "h03_gray-ranch_02.jpg",
+     960,
+     720
+    ],
+    [
+     "h03_gray-ranch_03.jpg",
+     960,
+     720
+    ],
+    [
+     "h03_gray-ranch_04.jpg",
+     960,
+     720
+    ],
+    [
+     "h03_gray-ranch_05.jpg",
+     960,
+     720
+    ],
+    [
+     "h03_gray-ranch_06.jpg",
+     960,
+     720
+    ],
+    [
+     "h03_gray-ranch_07.jpg",
+     960,
+     720
+    ]
+   ]
+  },
+  {
+   "id": "h02",
+   "name": "Long tan ranch with carport",
+   "facts": [
+    [
+     "Completed",
+     "2016"
+    ],
+    [
+     "Size",
+     "2,600 sq ft"
+    ],
+    [
+     "Layout",
+     "3 bed · 2.5 bath"
+    ]
+   ],
+   "features": "",
+   "desc": "A long single-story ranch with an attached carport. The photos follow it from framing to the finished exterior.",
+   "posted": "Aug 20, 2016 (more Feb 12, 2019)",
+   "sort": 2016,
+   "progress": false,
+   "thumb": "h02_long-tan-ranch-with-carport_01.jpg",
+   "photos": [
+    [
+     "h02_long-tan-ranch-with-carport_01.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_02.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_03.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_04.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_05.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_06.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_07.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_08.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_09.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_10.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_11.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_12.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_13.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_14.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_15.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_16.jpg",
+     960,
+     539
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_17.jpg",
+     720,
+     404
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_18.jpg",
+     720,
+     404
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_19.jpg",
+     720,
+     405
+    ],
+    [
+     "h02_long-tan-ranch-with-carport_20.jpg",
+     720,
+     405
+    ]
+   ]
+  },
+  {
+   "id": "h01",
+   "name": "Three-bedroom spec home",
+   "facts": [
+    [
+     "Completed",
+     "2008"
+    ],
+    [
+     "Size",
+     "1,980 sq ft"
+    ],
+    [
+     "Layout",
+     "3 bed · 2 bath"
+    ],
+    [
+     "Stories",
+     "1"
+    ],
+    [
+     "Location",
+     "Livingston, TX"
+    ]
+   ],
+   "features": "",
+   "desc": "Built as a spec home, with a back porch, ceramic floors in the foyer and an open-concept layout.",
+   "posted": "Nov 23, 2011",
+   "sort": 2008,
+   "progress": false,
+   "thumb": "h01_three-bedroom-spec-home_01.jpg",
+   "photos": [
+    [
+     "h01_three-bedroom-spec-home_01.jpg",
+     816,
+     488
+    ],
+    [
+     "h01_three-bedroom-spec-home_02.jpg",
+     816,
+     488
+    ],
+    [
+     "h01_three-bedroom-spec-home_03.jpg",
+     816,
+     488
+    ],
+    [
+     "h01_three-bedroom-spec-home_04.jpg",
+     816,
+     488
+    ],
+    [
+     "h01_three-bedroom-spec-home_05.jpg",
+     816,
+     488
+    ]
+   ]
+  }
+ ],
+ "other": [
+  {
+   "id": "w02",
+   "name": "Warehouse office build-out",
+   "facts": [],
+   "features": "",
+   "desc": "Offices and restrooms framed and finished inside a warehouse space.",
+   "posted": "March 28, 2019",
+   "sort": 2019,
+   "progress": false,
+   "thumb": "2019-03-28_warehouse-office-build-out_01.jpg",
+   "photos": [
+    [
+     "2019-03-28_warehouse-office-build-out_01.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-03-28_warehouse-office-build-out_02.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-03-28_warehouse-office-build-out_03.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-03-28_warehouse-office-build-out_04.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-03-28_warehouse-office-build-out_05.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-03-28_warehouse-office-build-out_06.jpg",
+     960,
+     720
+    ]
+   ]
+  },
+  {
+   "id": "w03",
+   "name": "Master bath with tiled soaking tub",
+   "facts": [],
+   "features": "",
+   "desc": "A tiled step-up soaking tub and a tiled walk-in shower.",
+   "posted": "February 21, 2019",
+   "sort": 2019,
+   "progress": false,
+   "thumb": "2019-02-21_master-bath-with-tiled-soaking-tub_01.jpg",
+   "photos": [
+    [
+     "2019-02-21_master-bath-with-tiled-soaking-tub_01.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-02-21_master-bath-with-tiled-soaking-tub_02.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-02-21_master-bath-with-tiled-soaking-tub_03.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-02-21_master-bath-with-tiled-soaking-tub_04.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-02-21_master-bath-with-tiled-soaking-tub_05.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-02-21_master-bath-with-tiled-soaking-tub_06.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-02-21_master-bath-with-tiled-soaking-tub_07.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-02-21_master-bath-with-tiled-soaking-tub_08.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-02-21_master-bath-with-tiled-soaking-tub_09.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-02-21_master-bath-with-tiled-soaking-tub_10.jpg",
+     960,
+     720
+    ],
+    [
+     "2019-02-21_master-bath-with-tiled-soaking-tub_11.jpg",
+     960,
+     720
+    ]
+   ]
+  },
+  {
+   "id": "w05",
+   "name": "Cedar garage and carport",
+   "facts": [],
+   "features": "",
+   "desc": "A cedar-sided garage and carport with a wood-plank ceiling.",
+   "posted": "February 12, 2019",
+   "sort": 2019,
+   "progress": false,
+   "thumb": "2019-02-12_cedar-garage-and-carport_01.jpg",
+   "photos": [
+    [
+     "2019-02-12_cedar-garage-and-carport_01.jpg",
+     720,
+     430
+    ],
+    [
+     "2019-02-12_cedar-garage-and-carport_02.jpg",
+     720,
+     430
+    ],
+    [
+     "2019-02-12_cedar-garage-and-carport_03.jpg",
+     720,
+     430
+    ]
+   ]
+  },
+  {
+   "id": "w06",
+   "name": "Brick ranch addition",
+   "facts": [],
+   "features": "",
+   "desc": "An addition framed onto the side of a brick ranch house, with a new gable roof over it.",
+   "posted": "February 12, 2019",
+   "sort": 2019,
+   "progress": false,
+   "thumb": "2019-02-12_brick-ranch-addition_01.jpg",
+   "photos": [
+    [
+     "2019-02-12_brick-ranch-addition_01.jpg",
+     720,
+     404
+    ],
+    [
+     "2019-02-12_brick-ranch-addition_02.jpg",
+     720,
+     404
+    ],
+    [
+     "2019-02-12_brick-ranch-addition_03.jpg",
+     720,
+     404
+    ]
+   ]
+  },
+  {
+   "id": "w07",
+   "name": "Cedar pergola",
+   "facts": [],
+   "features": "",
+   "desc": "Posted with the caption “Cedar pergola.”",
+   "posted": "February 12, 2019",
+   "sort": 2019,
+   "progress": false,
+   "thumb": "2019-02-12_cedar-pergola_01.jpg",
+   "photos": [
+    [
+     "2019-02-12_cedar-pergola_01.jpg",
+     720,
+     405
+    ]
+   ]
+  },
+  {
+   "id": "w08",
+   "name": "Assorted work",
+   "facts": [],
+   "features": "",
+   "desc": "Other work from the same album that can’t be matched to a specific house: framing, flooring, a framed staircase, French doors and a finished house.",
+   "posted": "February 12, 2019",
+   "sort": 2019,
+   "progress": false,
+   "thumb": "2019-02-12_assorted-work_01.jpg",
+   "photos": [
+    [
+     "2019-02-12_assorted-work_01.jpg",
+     720,
+     404
+    ],
+    [
+     "2019-02-12_assorted-work_02.jpg",
+     720,
+     404
+    ],
+    [
+     "2019-02-12_assorted-work_03.jpg",
+     720,
+     404
+    ],
+    [
+     "2019-02-12_assorted-work_04.jpg",
+     720,
+     405
+    ],
+    [
+     "2019-02-12_assorted-work_05.jpg",
+     720,
+     427
+    ],
+    [
+     "2019-02-12_assorted-work_06.jpg",
+     570,
+     960
+    ],
+    [
+     "2019-02-12_assorted-work_07.jpg",
+     539,
+     960
+    ],
+    [
+     "2019-02-12_assorted-work_08.jpg",
+     539,
+     960
+    ]
+   ]
+  },
+  {
+   "id": "w09",
+   "name": "Tiled walk-in shower",
+   "facts": [],
+   "features": "",
+   "desc": "A tiled shower with an accent band and a tiled niche.",
+   "posted": "August 5, 2017",
+   "sort": 2017,
+   "progress": false,
+   "thumb": "2017-08-05_tiled-walk-in-shower_01.jpg",
+   "photos": [
+    [
+     "2017-08-05_tiled-walk-in-shower_01.jpg",
+     960,
+     720
+    ],
+    [
+     "2017-08-05_tiled-walk-in-shower_02.jpg",
+     960,
+     720
+    ],
+    [
+     "2017-08-05_tiled-walk-in-shower_03.jpg",
+     960,
+     720
+    ]
+   ]
+  },
+  {
+   "id": "w11",
+   "name": "Second-story addition on a brick home",
+   "facts": [],
+   "features": "",
+   "desc": "A second story framed onto an existing house, shown from framing to house wrap, plus a kitchen and shower.",
+   "posted": "August 20, 2016 (more photos posted February 12, 2019)",
+   "sort": 2016,
+   "progress": false,
+   "thumb": "2016-08-20_second-story-addition-on-a-brick-home_01.jpg",
+   "photos": [
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_01.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_02.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_03.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_04.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_05.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_06.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_07.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_08.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_09.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_10.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_11.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_12.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_13.jpg",
+     960,
+     539
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_14.jpg",
+     720,
+     404
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_15.jpg",
+     720,
+     404
+    ],
+    [
+     "2016-08-20_second-story-addition-on-a-brick-home_16.jpg",
+     720,
+     404
+    ]
+   ]
+  },
+  {
+   "id": "w15",
+   "name": "Tiled shower",
+   "facts": [],
+   "features": "",
+   "desc": "Posted with the caption “Shower from awhile back.”",
+   "posted": "April 6, 2015",
+   "sort": 2015,
+   "progress": false,
+   "thumb": "2015-04-06_tiled-shower_01.jpg",
+   "photos": [
+    [
+     "2015-04-06_tiled-shower_01.jpg",
+     960,
+     720
+    ]
+   ]
+  },
+  {
+   "id": "w16",
+   "name": "Covered front deck",
+   "facts": [],
+   "features": "",
+   "desc": "A covered wooden deck built across the front of a house.",
+   "posted": "November 24, 2014",
+   "sort": 2014,
+   "progress": false,
+   "thumb": "2014-11-24_covered-front-deck_01.jpg",
+   "photos": [
+    [
+     "2014-11-24_covered-front-deck_01.jpg",
+     960,
+     720
+    ],
+    [
+     "2014-11-24_covered-front-deck_02.jpg",
+     960,
+     720
+    ],
+    [
+     "2014-11-24_covered-front-deck_03.jpg",
+     960,
+     720
+    ]
+   ]
+  },
+  {
+   "id": "w17",
+   "name": "Hardwood stairs and hallway",
+   "facts": [],
+   "features": "",
+   "desc": "Wood flooring on a staircase, landing and hallway.",
+   "posted": "November 24, 2014",
+   "sort": 2014,
+   "progress": false,
+   "thumb": "2014-11-24_hardwood-stairs-and-hallway_01.jpg",
+   "photos": [
+    [
+     "2014-11-24_hardwood-stairs-and-hallway_01.jpg",
+     960,
+     720
+    ],
+    [
+     "2014-11-24_hardwood-stairs-and-hallway_02.jpg",
+     960,
+     720
+    ],
+    [
+     "2014-11-24_hardwood-stairs-and-hallway_03.jpg",
+     960,
+     720
+    ],
+    [
+     "2014-11-24_hardwood-stairs-and-hallway_04.jpg",
+     960,
+     720
+    ],
+    [
+     "2014-11-24_hardwood-stairs-and-hallway_05.jpg",
+     960,
+     720
+    ]
+   ]
+  },
+  {
+   "id": "w18",
+   "name": "Lakehouse carport cover",
+   "facts": [],
+   "features": "",
+   "desc": "Posted with the caption “nice little cover on a lakehouse.”",
+   "posted": "March 25, 2013",
+   "sort": 2013,
+   "progress": false,
+   "thumb": "2013-03-25_lakehouse-carport-cover_01.jpg",
+   "photos": [
+    [
+     "2013-03-25_lakehouse-carport-cover_01.jpg",
+     1600,
+     1200
+    ]
+   ]
+  },
+  {
+   "id": "w19",
+   "name": "Gray house addition with metal roof",
+   "facts": [],
+   "features": "",
+   "desc": "An addition framed onto a house with a metal roof.",
+   "posted": "February 27, 2012",
+   "sort": 2012,
+   "progress": false,
+   "thumb": "2012-02-27_gray-house-addition-with-metal-roof_01.jpg",
+   "photos": [
+    [
+     "2012-02-27_gray-house-addition-with-metal-roof_01.jpg",
+     816,
+     488
+    ],
+    [
+     "2012-02-27_gray-house-addition-with-metal-roof_02.jpg",
+     816,
+     488
+    ],
+    [
+     "2012-02-27_gray-house-addition-with-metal-roof_03.jpg",
+     816,
+     488
+    ],
+    [
+     "2012-02-27_gray-house-addition-with-metal-roof_04.jpg",
+     816,
+     488
+    ],
+    [
+     "2012-02-27_gray-house-addition-with-metal-roof_05.jpg",
+     816,
+     488
+    ],
+    [
+     "2012-02-27_gray-house-addition-with-metal-roof_06.jpg",
+     816,
+     488
+    ],
+    [
+     "2012-02-27_gray-house-addition-with-metal-roof_07.jpg",
+     816,
+     488
+    ],
+    [
+     "2012-02-27_gray-house-addition-with-metal-roof_08.jpg",
+     816,
+     488
+    ]
+   ]
+  }
+ ]
+}
